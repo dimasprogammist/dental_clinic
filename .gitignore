@@ -1,0 +1,47 @@
+# .gitignore
+# Virtual Environment
+venv/
+env/
+.venv
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Environment
+.env
+*.env.local
+
+# Logs
+logs/
+*.log
+
+# Database backups
+backups/
+*.sql
+*.dump
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Config with secrets
+config/local_settings.json
+
+# Compiled files
+*.pyc
+*.pyo

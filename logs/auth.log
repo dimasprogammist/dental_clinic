@@ -1,0 +1,11 @@
+2026-05-02 22:14:32 | auth | WARNING | Попытка входа с несуществующим пользователем: root
+2026-05-02 22:14:42 | auth | WARNING | Неверный пароль для пользователя: admin
+2026-05-02 22:14:48 | auth | WARNING | Неверный пароль для пользователя: admin
+2026-05-02 22:15:11 | auth | ERROR | Ошибка обновления времени входа: column "last_login" of relation "users" does not exist
+LINE 3:                         SET last_login = CURRENT_TIMESTAMP 
+                                    ^
+
+2026-05-02 22:19:09 | auth | ERROR | Ошибка обновления времени входа: column "last_login" of relation "users" does not exist
+LINE 3:                         SET last_login = CURRENT_TIMESTAMP 
+                                    ^
+

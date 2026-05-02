@@ -1,0 +1,38 @@
+{
+  "app_settings": {
+    "window_title": "Стоматологическая клиника - Система записи",
+    "window_width": 1400,
+    "window_height": 800,
+    "language": "ru",
+    "date_format": "dd.MM.yyyy",
+    "time_format": "HH:mm"
+  },
+  "clinic": {
+    "name": "Стоматологическая клиника",
+    "address": "ул. Примерная, д. 123",
+    "phone": "+7 (999) 123-45-67",
+    "working_hours": {
+      "start": "09:00",
+      "end": "18:00",
+      "breaks": [
+        {"start": "13:00", "end": "14:00"}
+      ]
+    },
+    "appointment_duration": 30,
+    "max_patients_per_day": 20,
+    "doctors_count": 3
+  },
+  "security": {
+    "min_password_length": 8,
+    "require_special_chars": true,
+    "session_timeout_minutes": 480,
+    "max_login_attempts": 3,
+    "block_time_seconds": 300
+  },
+  "ui": {
+    "theme": "light",
+    "font_family": "Segoe UI",
+    "font_size": 12,
+    "show_patient_photos": false
+  }
+}
